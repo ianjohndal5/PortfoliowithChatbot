@@ -16,6 +16,7 @@ import {
   Layers,
   Smartphone
 } from "lucide-react";
+import ProjectCard from "@/components/ProjectCard";
 
 export default function Home() {
   return (
@@ -56,11 +57,30 @@ export default function Home() {
               </p>
 
               <div className="flex flex-wrap gap-4 pt-4">
-                <Button size="lg" className="gap-2 bg-gradient-to-r from-blue-600 to-indigo-600 hover:from-blue-700 hover:to-indigo-700">
+                <Button 
+                  size="lg" 
+                  className="gap-2 bg-gradient-to-r from-blue-600 to-indigo-600 hover:from-blue-700 hover:to-indigo-700"
+                  onClick={() => {
+                    const element = document.getElementById('projects');
+                    if (element) {
+                      element.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                    }
+                  }}
+                >
                   <Github className="h-5 w-5" />
                   View Projects
                 </Button>
-                <Button size="lg" variant="outline" className="gap-2 border-2">
+                <Button 
+                  size="lg" 
+                  variant="outline" 
+                  className="gap-2 border-2"
+                  onClick={() => {
+                    const element = document.getElementById('about');
+                    if (element) {
+                      element.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                    }
+                  }}
+                >
                   <Mail className="h-5 w-5" />
                   Let's Connect
                 </Button>
@@ -327,7 +347,27 @@ export default function Home() {
             </p>
           </div>
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-            {/* Projects will be added here */}
+            <ProjectCard
+              title="SugbuDeals Mobile"
+              description="A React Native mobile application for discovering and sharing the best deals in Cebu (Sugbu). Find discounts, promotions, and special offers from local businesses near you. Capstone project featuring location-based deal discovery and real-time notifications."
+              technologies={["React Native", "TypeScript", "Expo", "Mobile Development"]}
+              image="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?w=800&h=600&fit=crop&q=80"
+              githubUrl="https://github.com/SugbuDeals/mobile"
+            />
+            <ProjectCard
+              title="AGABAY Pocket Classroom"
+              description="An innovative educational platform with IoT integration for smart classroom management. Features real-time monitoring, automated attendance tracking, and interactive learning tools. Designed to enhance the educational experience through technology."
+              technologies={["IoT", "Python", "HTML", "CSS", "JavaScript", "Hardware Integration"]}
+              image="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?w=800&h=600&fit=crop&q=80"
+              githubUrl="https://github.com/ianjohndal5/Poject-AGABAY-Pocket-Classroom"
+            />
+            <ProjectCard
+              title="LendSpace"
+              description="A comprehensive facility lending platform that allows users to book, manage, and track facility rentals. Features include availability calendars, booking management, and facility categorization. Perfect for managing shared spaces and resources."
+              technologies={["Web Development", "JavaScript", "HTML", "CSS", "Database"]}
+              image="https://images.unsplash.com/photo-1497366216548-37526070297c?w=800&h=600&fit=crop&q=80"
+              githubUrl="https://github.com/ianjohndal5/LendSpace"
+            />
           </div>
         </div>
       </section>
