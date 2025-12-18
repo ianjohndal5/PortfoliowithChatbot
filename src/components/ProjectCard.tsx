@@ -1,3 +1,4 @@
+import React from "react";
 import { ExternalLink, Github, ArrowRight } from "lucide-react";
 import { Card, CardContent, CardHeader, CardTitle } from "./ui/card";
 import { Button } from "./ui/button";
@@ -12,7 +13,7 @@ export interface ProjectCardProps {
   demoUrl?: string;
 }
 
-function ProjectCard({ title, description, technologies, image, githubUrl, demoUrl }: ProjectCardProps): JSX.Element {
+function ProjectCard({ title, description, technologies, image, githubUrl, demoUrl }: ProjectCardProps): React.JSX.Element {
   return (
     <Card className="group relative overflow-hidden bg-gradient-to-br from-white to-slate-50 dark:from-slate-800 dark:to-slate-900 border-2 border-slate-200 dark:border-slate-700 hover:border-blue-500 dark:hover:border-blue-400 transition-all duration-300 hover:shadow-2xl hover:-translate-y-2">
       {/* Decorative gradient overlay on hover */}
