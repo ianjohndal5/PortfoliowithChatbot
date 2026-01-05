@@ -358,7 +358,7 @@ export default function Home() {
               title="AGABAY Pocket Classroom"
               description="This project was purposely made for the convention in our school to showcase it to our guest judges but also for my fellow schoolmates too that came from different departments. I was the one in charge of the software development aswell as the hardware integration. We were only consisting of 3 people in the team, my other members contributed in financial assistance and hardware assistance. An innovative educational platform with IoT integration for smart classroom management. Features real-time monitoring, automated attendance tracking, and interactive learning tools. Designed to enhance the educational experience through technology."
               technologies={["IoT", "Python", "HTML", "CSS", "JavaScript", "Hardware Integration"]}
-              videoUrl="/public/demo.mp4"
+              videoUrl="/demo.mp4"
               image="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?w=800&h=600&fit=crop&q=80"
               githubUrl="https://github.com/ianjohndal5/Poject-AGABAY-Pocket-Classroom"
             />
