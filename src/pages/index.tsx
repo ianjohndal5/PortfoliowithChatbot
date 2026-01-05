@@ -150,7 +150,7 @@ export default function Home() {
                   troubleshooting logic errors, and the constant excitement of seeing a project finally "click."
                 </p>
                 <p className="text-slate-700 dark:text-slate-300 leading-relaxed text-lg">
-                  I don't claim to know everything—the tech world moves too fast for that. But what I do bring to the table is a solid foundation, 
+                  I don't claim to know everything in the tech world moves too fast for that. But what I do bring to the table is a solid foundation, 
                   a relentless curiosity, and the grit of a student who has learned how to learn.
                 </p>
               </div>
@@ -349,21 +349,22 @@ export default function Home() {
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
             <ProjectCard
               title="SugbuDeals Mobile"
-              description="A React Native mobile application for discovering and sharing the best deals in Cebu (Sugbu). Find discounts, promotions, and special offers from local businesses near you. Capstone project featuring location-based deal discovery and real-time notifications."
+              description="With my team i contributed in this project mostly in frontend development but also some of the backend. This is a React Native mobile application for discovering and sharing the best deals in Cebu (Sugbu). Find discounts, promotions, and special offers from local businesses near you. Capstone project featuring location-based deal discovery and real-time notifications."
               technologies={["React Native", "TypeScript", "Expo", "Mobile Development"]}
               image="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?w=800&h=600&fit=crop&q=80"
               githubUrl="https://github.com/SugbuDeals/mobile"
             />
             <ProjectCard
               title="AGABAY Pocket Classroom"
-              description="An innovative educational platform with IoT integration for smart classroom management. Features real-time monitoring, automated attendance tracking, and interactive learning tools. Designed to enhance the educational experience through technology."
+              description="This project was purposely made for the convention in our school to showcase it to our guest judges but also for my fellow schoolmates too that came from different departments. I was the one in charge of the software development aswell as the hardware integration. We were only consisting of 3 people in the team, my other members contributed in financial assistance and hardware assistance. An innovative educational platform with IoT integration for smart classroom management. Features real-time monitoring, automated attendance tracking, and interactive learning tools. Designed to enhance the educational experience through technology."
               technologies={["IoT", "Python", "HTML", "CSS", "JavaScript", "Hardware Integration"]}
+              videoUrl="/public/demo.mp4"
               image="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?w=800&h=600&fit=crop&q=80"
               githubUrl="https://github.com/ianjohndal5/Poject-AGABAY-Pocket-Classroom"
             />
             <ProjectCard
               title="LendSpace"
-              description="A comprehensive facility lending platform that allows users to book, manage, and track facility rentals. Features include availability calendars, booking management, and facility categorization. Perfect for managing shared spaces and resources."
+              description="This project introduced me to the .NET framework and it was my first time using it. I contributed in this project mostly in designing and the finishing touches of the backend. A comprehensive facility lending platform that allows users to book, manage, and track facility rentals. Features include availability calendars, booking management, and facility categorization. Perfect for managing shared spaces and resources."
               technologies={["Web Development", "JavaScript", "HTML", "CSS", "Database"]}
               image="https://images.unsplash.com/photo-1497366216548-37526070297c?w=800&h=600&fit=crop&q=80"
               githubUrl="https://github.com/ianjohndal5/LendSpace"

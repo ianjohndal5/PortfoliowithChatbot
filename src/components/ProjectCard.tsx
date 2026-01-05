@@ -8,17 +8,35 @@ export interface ProjectCardProps {
   title: string;
   description: string;
   technologies: string[];
+  videoUrl?: string;
   image?: string;
   githubUrl?: string;
   demoUrl?: string;
 }
 
-function ProjectCard({ title, description, technologies, image, githubUrl, demoUrl }: ProjectCardProps): React.JSX.Element {
+function ProjectCard({ title, description, videoUrl, technologies, image, githubUrl, demoUrl }: ProjectCardProps): React.JSX.Element {
   return (
     <Card className="group relative overflow-hidden bg-gradient-to-br from-white to-slate-50 dark:from-slate-800 dark:to-slate-900 border-2 border-slate-200 dark:border-slate-700 hover:border-blue-500 dark:hover:border-blue-400 transition-all duration-300 hover:shadow-2xl hover:-translate-y-2">
       {/* Decorative gradient overlay on hover */}
       <div className="absolute inset-0 bg-gradient-to-br from-blue-500/0 via-indigo-500/0 to-purple-500/0 group-hover:from-blue-500/5 group-hover:via-indigo-500/5 group-hover:to-purple-500/5 transition-all duration-300 pointer-events-none"></div>
       
+      {/* Project Video */}
+      {videoUrl && (
+        <div className="relative w-full h-48 overflow-hidden bg-gradient-to-br from-blue-100 to-indigo-100 dark:from-blue-900/20 dark:to-indigo-900/20">
+          <video 
+            src={videoUrl} 
+            className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-300"
+            controls
+            loop
+            muted
+            autoPlay
+            playsInline
+          >
+            <source src={videoUrl} type="video/mp4" />
+            Your browser does not support the video tag.
+          </video>
+        </div>
+      )}
       {/* Project Image */}
       {image && (
         <div className="relative w-full h-48 overflow-hidden bg-gradient-to-br from-blue-100 to-indigo-100 dark:from-blue-900/20 dark:to-indigo-900/20">
