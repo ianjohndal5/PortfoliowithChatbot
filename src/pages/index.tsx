@@ -351,6 +351,7 @@ export default function Home() {
               title="SugbuDeals Mobile"
               description="With my team i contributed in this project mostly in frontend development but also some of the backend. This is a React Native mobile application for discovering and sharing the best deals in Cebu (Sugbu). Find discounts, promotions, and special offers from local businesses near you. Capstone project featuring location-based deal discovery and real-time notifications."
               technologies={["React Native", "TypeScript", "Expo", "Mobile Development"]}
+              videoUrl="/sugbudeals.mp4"
               image="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?w=800&h=600&fit=crop&q=80"
               githubUrl="https://github.com/SugbuDeals/mobile"
             />
@@ -358,7 +359,7 @@ export default function Home() {
               title="AGABAY Pocket Classroom"
               description="This project was purposely made for the convention in our school to showcase it to our guest judges but also for my fellow schoolmates too that came from different departments. I was the one in charge of the software development aswell as the hardware integration. We were only consisting of 3 people in the team, my other members contributed in financial assistance and hardware assistance. An innovative educational platform with IoT integration for smart classroom management. Features real-time monitoring, automated attendance tracking, and interactive learning tools. Designed to enhance the educational experience through technology."
               technologies={["IoT", "Python", "HTML", "CSS", "JavaScript", "Hardware Integration"]}
-              videoUrl="/demo.mp4"
+              videoUrl="/agbay.mp4"
               image="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?w=800&h=600&fit=crop&q=80"
               githubUrl="https://github.com/ianjohndal5/Poject-AGABAY-Pocket-Classroom"
             />
@@ -366,6 +367,7 @@ export default function Home() {
               title="LendSpace"
               description="This project introduced me to the .NET framework and it was my first time using it. I contributed in this project mostly in designing and the finishing touches of the backend. A comprehensive facility lending platform that allows users to book, manage, and track facility rentals. Features include availability calendars, booking management, and facility categorization. Perfect for managing shared spaces and resources."
               technologies={["Web Development", "JavaScript", "HTML", "CSS", "Database"]}
+              videoUrl="/lendspace.mp4"
               image="https://images.unsplash.com/photo-1497366216548-37526070297c?w=800&h=600&fit=crop&q=80"
               githubUrl="https://github.com/ianjohndal5/LendSpace"
             />
