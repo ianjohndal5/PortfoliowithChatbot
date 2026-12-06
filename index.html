@@ -2,20 +2,43 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/icon.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Ian John L. Dal - Student Developer</title>
+    <title>Ian John Dal · Web developer</title>
+    <meta
+      name="description"
+      content="Ian John Dal builds web apps, developer tools and the occasional game mod. TypeScript, React and C#/.NET, with computer vision on the side."
+    />
+    <link rel="canonical" href="https://ianjohndal.onrender.com/" />
+    <link rel="icon" type="image/svg+xml" href="/icon.svg" />
+    <meta name="theme-color" content="#0f3d2e" />
+    <meta name="color-scheme" content="light dark" />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Ian John Dal" />
+    <meta property="og:title" content="Ian John Dal · Web developer" />
+    <meta
+      property="og:description"
+      content="Web apps, developer tools and the occasional game mod. TypeScript, React and C#/.NET."
+    />
+    <meta property="og:url" content="https://ianjohndal.onrender.com/" />
+    <meta property="og:image" content="https://ianjohndal.onrender.com/profile.jpg" />
+    <meta property="og:image:alt" content="Portrait of Ian John Dal" />
+    <meta name="twitter:card" content="summary" />
+
+    <script>
+      // Apply the saved or system theme before the first paint (see src/hooks/useTheme.ts).
+      ;(function () {
+        try {
+          var saved = localStorage.getItem('theme')
+          var dark = saved ? saved === 'dark' : window.matchMedia('(prefers-color-scheme: dark)').matches
+          if (dark) document.documentElement.classList.add('dark')
+        } catch (e) {}
+      })()
+    </script>
   </head>
   <body>
+    <noscript>This site needs JavaScript. You can reach Ian at ianjohndal5@gmail.com.</noscript>
     <div id="root"></div>
     <script type="module" src="/src/main.tsx"></script>
-    <script type="module">
-      import Chatbot from "https://cdn.jsdelivr.net/npm/flowise-embed/dist/web.js"
-      Chatbot.init({
-          chatflowid: "3914889f-6c98-47a5-84b4-d4a057a3ee4c",
-          apiHost: "https://cloud.flowiseai.com",
-      })
-    </script>
   </body>
 </html>
-

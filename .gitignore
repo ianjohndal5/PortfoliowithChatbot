@@ -1,9 +1,8 @@
 node_modules
+dist
+*.tsbuildinfo
 .env
 .env.local
 .env.development.local
 .env.test.local
 .env.production.local
-
-# Video files (too large for GitHub)
-public/*.mp4
